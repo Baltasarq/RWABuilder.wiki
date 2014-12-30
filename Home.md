@@ -2,7 +2,7 @@ Wiki
 ====
 Documents
 ---------
-XmlFormat
+[[Xml-Format]]
 
 Reports
 -------
