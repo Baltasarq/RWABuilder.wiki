@@ -17,7 +17,7 @@ Root of the XML document is *menue*. This tag does not have a corresponding **na
 **Example**
 ```HTML
 <Menue>
-</Menu>
+</Menue>
 ```
 
 **Shown as**
@@ -127,7 +127,7 @@ Functions normally need an enclosing menu entry, unless they are at top level, i
 		[Tag="value"]
 		[AllowMultiselect="true/false"]
 		[DependsFrom="value"]
-		[Viewer="DataColumnsViewer/DataValuesViewer/Map/TaxTree"]*
+		[Viewer="DataColumnsViewer/DataValuesViewer/Map/TaxTree"]
 	/>]*
 	
 	[<FunctionArgument Name="argument_name"
