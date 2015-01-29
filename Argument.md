@@ -9,7 +9,8 @@ The purpose of the argument tag is to be able to specify arguments for functions
 * AllowMultiselect: TRUE/FALSE depending on whether multiple values at a time can be selected.
 * Tag: ?
 * Depends: ?
-* Viewer: Plain, DataColumns, DataValues, Map, TaxTree.
+* Description: Help info about the argument.
+* Viewer: Plain, DataColumns, DataValues, Map, TaxTree, SimpleValueSet, MultiValueSet, SimpleColorPicker, MultiColorPicker. The *viewer* tag can set values for the viewer (when *type* is *SimpleValueSet* or *MultiValueSet*).
 
 ```XML
 <Argument
@@ -19,6 +20,16 @@ The purpose of the argument tag is to be able to specify arguments for functions
     Depends="<depends>"
     Required="TRUE/FALSE"
     ReadOnly="TRUE/FALSE"
-    AllowMultiSelect="TRUE/FALSE"
-    Viewer="Plain/DataColumns/DataValues/Map/TaxTree" />
+    AllowMultiSelect="TRUE/FALSE" >
+    
+    <Description>
+        <Text Language="ES">Help info</Text>
+    </Description>
+
+    <Viewer
+            Type="Plain/DataColumns/DataValues/Map/TaxTree/
+                  SimpleValueSet/MultiValueSet/SimpleColorPicker/MultiColorPicker">
+            [<Data>CSV values</Data> <!--when type is Simple/MultiValueSet -->]
+    </Viewer>
+</Argument>
 ```
