@@ -1,4 +1,5 @@
-# Argument
+Argument
+========
 
 The purpose of the argument tag is to be able to specify arguments for functions and function calls. The possible values are as follows.
 
@@ -31,3 +32,9 @@ The purpose of the argument tag is to be able to specify arguments for functions
     </Viewer>
 </Argument>
 ```
+
+Occurrence frequency
+--------------------
+
+The most used fields are: Name, Value, ReadOnly y Multiselect.
+After that, DependsFrom is somewhat frequent.
