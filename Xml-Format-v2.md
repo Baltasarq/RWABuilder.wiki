@@ -1,0 +1,141 @@
+# Xml Format v2
+## Introduction
+This is a companion application to RWizard, which has the objective of creating the so called applications in RWizard. These are menus capable of launching functions in R, for example.
+
+For the rest of the document, it is assumed that the file is called example.xml. Also note that, though tags appear in a mixed upper and lower case, the XML engine of RAppMenu is case insensitive.
+
+## Format of the XML for the applications Menu
+
+### The Root tag: RWapp
+
+The root of the XML document is **RWapp**. This tag does not have a corresponding name attribute, in contrast to all other tags in this XML format. Note that the name of the menu name is no more taken from the name of the file.
+
+**Syntax**
+```HTML
+<RWapp AuthorEmail="john@doe.com" Date="2015-02-18">
+</RWapp>
+```
+
+**Example**
+```HTML
+<RWapp AuthorEmail="jbgarcia@uvigo.es" Date="2015-02-18">
+</RWapp>
+```
+
+The following attributes are available, though optional (they default to john@doe.com and the current date):
+- *AuthorEmail*: The e.mail of the author.
+- *Date*: The creation date of the app.
+
+### The Menu tag
+
+The **Menu** tag is used whenever a new submenu is needed, allowing to nest menus inside menus. However, there is always the need of a **Menu** tag just under the **RWapp** tag. This is mandatory. The **Menu** tag has a *name* attribute, and in case of the first **Menu** tag, just under **RWapp**, will be the name of the whole app, and therefore the name of the menu entry under the applications menu in RWizard. Again, note that the name of the menu name is no more taken from the name of the file.
+
+**Syntax for the root menu**
+```HTML
+<RWapp AuthorEmail="john@doe.com" Date="2015-02-18">
+<Menu Name="my_app_name">
+    <!-- ... -->
+</Menu>
+</RWapp>
+```
+
+**Example**
+```HTML
+<RWapp AuthorEmail="jbgarcia@uvigo.es" Date="2015-02-18">
+<Menu Name="MathApp">
+    <!-- ... -->
+</Menu>
+</RWapp>
+```
+
+**Shown as**
+```
+MathApp ->
+```
+
+**Syntax**
+```HTML
+<Menu Name="menu_name">
+    <!-- ... -->
+</Menu>
+```
+
+**Example**
+```HTML
+<RWapp AuthorEmail="jbgarcia@uvigo.es" Date="2015-02-18">
+<Menu Name="MathApp">
+    <Menue Name="Geometric">
+    </Menu>
+    <Menu Name="Manuals">
+        <!-- ... -->
+    </Menu>
+</Menu>
+</RWapp>
+```
+
+**Shown as**
+```
+MathApp -> Geometric ->
+        -> Manuals ->
+```
+
+### PDF File
+
+*PDF file* entries are a way to launch a PDF viewer for a given PDF document.
+
+**Syntax**
+```HTML
+<PDF Name="name_of_PDF_file" />
+```
+
+**Example**
+```HTML
+<RWapp AuthorEmail="jbgarcia@uvigo.es" Date="2015-02-18">
+<Menu Name="MathApp">
+    <Menue Name="Geometric">
+    </Menu>
+    <Menu Name="Manuals">
+        <PDF Name="geometric_functions.pdf"/>
+    </Menu>
+</Menu>
+</RWapp>
+```
+
+**Shown as**
+```
+MathApp -> Geometric
+        -> Manuals -> geometric_functions.pdf
+```
+
+Separators
+---------
+
+Separators make it possible to divide the menu in parts, specially when a group of options are not really correlated to another group of options.
+
+**Syntax**
+```HTML
+<Separator />
+```
+
+**Example**
+```HTML
+<RWapp AuthorEmail="jbgarcia@uvigo.es" Date="2015-02-18">
+<Menu Name="MathApp">
+    <Menue Name="Geometric">
+    </Menu>
+    <Separator />
+    <Menu Name="Manuals">
+        <PDF Name="geometric_functions.pdf"/>
+    </Menu>
+</Menu>
+</RWapp>
+```
+
+**Shown as**
+```
+example -> Geometric ->
+           ---------
+           Manuals -> geometric_functions.pdf
+```
+
+
