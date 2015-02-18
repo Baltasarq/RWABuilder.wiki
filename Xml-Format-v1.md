@@ -1,6 +1,6 @@
 XML Format
 ==========
-This is an auxiliary application to *RWizard*, which has the objective of creating the so called **applications** in *RWizard*. These are menus capable of launching functions in R, for example.
+This is a companion application to *RWizard*, which has the objective of creating the so called **applications** in *RWizard*. These are menus capable of launching functions in R, for example.
 
 For the rest of the document, it is assumed that the file is called *example.xml*. Also note that, though tags appear in a mixed upper and lower case, the XML engine of RAppMenu is case insensitive.
 
