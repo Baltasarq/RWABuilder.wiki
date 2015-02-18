@@ -24,7 +24,7 @@ The root of the XML document is **RWapp**. This tag does not have a correspondin
 
 The following attributes are available, though optional (they default to john@doe.com and the current date):
 - *AuthorEmail*: The e.mail of the author.
-- *Date*: The creation date of the app.
+- *Date*: The creation date of the app, following as in ISO 8601.
 
 ### The Menu tag
 
@@ -76,7 +76,7 @@ MathApp ->
 **Shown as**
 ```
 MathApp -> Geometric ->
-        -> Manuals ->
+           Manuals   ->
 ```
 
 ### PDF File
@@ -103,8 +103,8 @@ MathApp -> Geometric ->
 
 **Shown as**
 ```
-MathApp -> Geometric
-        -> Manuals -> geometric_functions.pdf
+MathApp -> Geometric ->
+        -> Manuals   -> geometric_functions.pdf
 ```
 
 Separators
@@ -133,9 +133,105 @@ Separators make it possible to divide the menu in parts, specially when a group 
 
 **Shown as**
 ```
-example -> Geometric ->
+MathApp -> Geometric ->
            ---------
-           Manuals -> geometric_functions.pdf
+           Manuals   -> geometric_functions.pdf
 ```
 
+Functions
+---------
 
+Functions are central for RWizard Applications. This allows to call existing functions from within RWizard, with a set of parameters and options.
+
+**Syntax**
+```HTML
+<Function Name="function_name"
+	[HasData="true/false"]
+	[RemoveQuotationMarks="true/false"]
+	[DataHeader="true/false"]
+	[DefaultData="value"]
+	[StartColumn="1"]
+	[EndColumn="1"]
+	[PreCommand="value"]>
+
+	[<ExecuteOnce Name="value" />]*
+
+
+	[<Argument... />]*
+</Function>
+```
+
+- **Argument** are the possible arguments for the function.
+
+**Example**
+```HTML
+<RWapp AuthorEmail="jbgarcia@uvigo.es" Date="2015-02-18">
+<Menu Name="MathApp">
+    <Menu Name="Numeric">
+        <Function Name="pow">
+                <Argument Name="x" Required="TRUE" />
+                <Argument Name="y" />
+        </Function>
+        <Function Name="sqrt">
+                <Argument Name="x" Required="TRUE" />
+        </Function>
+    </Menu>
+    <Menu Name="Geometric">
+        <Function Name="sin">
+                <Argument Name="x" Required="TRUE" />
+        </Function>
+        <Function Name="cos">
+                <Argument Name="x" Required="TRUE" />
+        </Function>
+    </Menu>
+    <Separator />
+    <Menu Name="Manuals">
+        <PDF Name="numeric_functions.pdf"/>
+        <PDF Name="geometric_functions.pdf"/>
+    </Menu>
+</Menu>
+</RWapp>
+```
+
+**Shown as**
+```
+MathApp -> Numeric   -> pow
+                        sqrt
+           Geometric -> sin
+                        cos
+           ---------
+           Manuals   -> numeric_functions.pdf  
+                        geometric_functions.pdf
+```
+
+Graphic menus
+-------------
+
+These are submenus which show an image for each function.
+
+**Syntax**
+```HTML
+<MenuEntry Name="menu_name" ImageWidth="16..250" ImageHeight="16..250" MinNumberColumns="1">
+	<MenuEntry Name="function_name" ImagePath="/path/to/file.png" ImageTooltip="help">
+		<Function Name="function_name" ...>
+		</Function>
+	</MenuEntry>
+</MenuEntry>
+```
+
+**Example**
+```HTML
+<MenuEntry Name="Graph menu of numeric functions" ImageWidth="64" ImageHeight="64">
+	<MenuEntry Name="pow" ImagePath="pow.png" ImageTooltip="powers a given base to an exponent">
+		<Function Name="pow">
+			<RequiredArgument Name="base">
+			<Argument Name="exponent">
+		</Function>
+	</MenuEntry>
+	<MenuEntry Name="sqrt" ImagePath="sqrt.png" ImageTooltip="square root">
+		<Function Name="sqrt">
+			<RequiredArgument Name="x">
+		</Function>
+	</MenuEntry>
+</MenuEntry>
+```
