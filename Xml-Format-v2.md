@@ -145,7 +145,7 @@ Functions are central for RWizard Applications. This allows to call existing fun
 
 **Syntax**
 ```HTML
-<Function Name="function_name"
+<Function Package="package_name" Name="function_name"
 	[HasData="true/false"]
 	[RemoveQuotationMarks="true/false"]
 	[DataHeader="true/false"]
@@ -168,19 +168,19 @@ Functions are central for RWizard Applications. This allows to call existing fun
 <RWapp AuthorEmail="jbgarcia@uvigo.es" Date="2015-02-18">
 <Menu Name="MathApp">
     <Menu Name="Numeric">
-        <Function Name="pow">
+        <Function Package="base-package" Name="pow">
                 <Argument Name="x" Required="TRUE" />
                 <Argument Name="y" />
         </Function>
-        <Function Name="sqrt">
+        <Function Package="base-package" Name="sqrt">
                 <Argument Name="x" Required="TRUE" />
         </Function>
     </Menu>
     <Menu Name="Geometric">
-        <Function Name="sin">
+        <Function Package="base-package" Name="sin">
                 <Argument Name="x" Required="TRUE" />
         </Function>
-        <Function Name="cos">
+        <Function Package="base-package" Name="cos">
                 <Argument Name="x" Required="TRUE" />
         </Function>
     </Menu>
@@ -227,7 +227,7 @@ The purpose of the argument tag is to be able to specify arguments for functions
     AllowMultiSelect="TRUE/FALSE" >
     
     <Description>
-        <Text Language="ES">Help info</Text>
+        <Text Language="ES">Help info</Text> <!--language ISO 936 code-->
     </Description>
 
     <Viewer
@@ -251,7 +251,7 @@ These are submenus which show an image for each function.
 ```HTML
 <GraphicMenu Name="menu_name" ImageWidth="16..250" ImageHeight="16..250" MinNumberColumns="1">
         <GraphicEntry Image="/path/to/file.png" ImageTooltip="help">
-            <Function Name="function_name" ...>
+            <Function Package="package_name" Name="function_name" ...>
             </Function>
         </GraphicEntry>
 </GraphicMenu>
@@ -263,13 +263,13 @@ These are submenus which show an image for each function.
 <Menu Name="GraphApp">
 <GraphicMenu Name="Graph menu of numeric functions" ImageWidth="64" ImageHeight="64">
         <GraphicEntry Image="pow.png" ImageTooltip="powers a given base to an exponent">
-                <Function Name="pow">
+                <Function Package="base-package" Name="pow">
                         <Argument Name="base" Required="TRUE" />
                         <Argument Name="exponent" Required="TRUE" />
                 </Function>
         </GraphicEntry>
         <GraphicEntry Image="sqrt.png" ImageTooltip="square root">
-                <Function Name="sqrt">
+                <Function Package="base-package" Name="sqrt">
                         <Argument Name="x" Required="TRUE" />
                 </Function>
         </GraphicEntry>
