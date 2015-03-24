@@ -215,7 +215,8 @@ The purpose of the argument tag is to be able to specify arguments for functions
 * AllowMultiselect: TRUE/FALSE depending on whether multiple values at a time can be selected.
 * Depends: Connects this argument to an existing variable, making it possible to select from the categories of the second.
 * Description: Help info about the argument.
-* Viewer: Plain, DataColumns, DataValues, Map, TaxTree, SimpleValueSet, MultiValueSet, SimpleColorPicker, MultiColorPicker. The *viewer* tag can determine a set values for the viewer (when *type* is *SimpleValueSet* or *MultiValueSet*).
+* Viewer: Plain, DataColumns, DataValues, Map, TaxTree, SimpleValueSet, MultiValueSet, SimpleColorPicker, MultiColorPicker. The *viewer* tag can determine a set values for the viewer (when *type* is *SimpleValueSet* or *MultiValueSet*). Take into account that, for backwards compatibility reasons, the viewer info can be loaded from an attribute of Function, when is simple, but will always be saved as a sub-tag.
+* Data: This can also appear as an attribute for Function when it is simple, but is always saved as a sub-tag. The main information is the value for the data field, but it can also include the start column and end column information.
 
 ```XML
 <Argument
