@@ -147,8 +147,8 @@ Functions are central for RWizard Applications. This allows to call existing fun
 ```HTML
 <Function Package="package_name" Name="function_name"
 	[HasData="true/false"]
+        [DataHeader="true/false"]
 	[RemoveQuotationMarks="true/false"]
-	[DataHeader="true/false"]
 	[DefaultData="value"]
 	[StartColumn="1"]
 	[EndColumn="1"]
@@ -215,8 +215,8 @@ The purpose of the argument tag is to be able to specify arguments for functions
 * AllowMultiselect: TRUE/FALSE depending on whether multiple values at a time can be selected.
 * Depends: Connects this argument to an existing variable, making it possible to select from the categories of the second.
 * Description: Help info about the argument.
-* Viewer: Plain, DataColumns, DataValues, Map, TaxTree, SimpleValueSet, MultiValueSet, SimpleColorPicker, MultiColorPicker. The *viewer* tag can determine a set values for the viewer (when *type* is *SimpleValueSet* or *MultiValueSet*). Take into account that, for backwards compatibility reasons, the viewer info can be loaded from an attribute of Function, when is simple, but will always be saved as a sub-tag.
-* Data: This can also appear as an attribute for Function when it is simple, but is always saved as a sub-tag. The main information is the value for the data field, but it can also include the start column and end column information.
+* Viewer: Plain, DataColumns, DataValues, Map, TaxTree, SimpleValueSet, MultiValueSet, SimpleColorPicker, MultiColorPicker. The *viewer* tag can determine a set values for the viewer (when *type* is *SimpleValueSet* or *MultiValueSet*). Take into account that, for backwards compatibility reasons, the viewer info can be loaded from an attribute of Function, when is simple (i.e., there is no data information).
+* Data: This can also appear as an attribute for Function when it is simple (i.e., no start and end columns information is needed). The main information is the value for the data field, but it can also include the start column and end column information.
 
 ```XML
 <Argument
