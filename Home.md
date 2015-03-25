@@ -2,7 +2,7 @@ Wiki
 ====
 Documents
 ---------
-[[XMl v1|Xml-Format-v1]]
+[[XML v1|Xml-Format-v1]]
 
 [[XML v2|Xml-Format-v2]]
 
