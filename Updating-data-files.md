@@ -63,6 +63,37 @@ New XML file:
 ```
 (please note that you don't have to type '\n', but press ENTER).
 
+The *Data* attribute of **Function** can be left as is, unless attributes *EndColumn* and *StartColumn* do also appear. In that case, **Data** will be a subtag of **Function**, containing the columns information.
+
+Old XML file:
+```XML
+<Menue>
+<MenueEntry Name="Factors affecting species richness">
+<Function Name="Factors1" HasData="TRUE" DefaultData="data(Sharks)" PreCommand="@_Build_AdWorld_">
+<!-- more things... -->
+</Function>
+<Function Name="Factors2" HasData="TRUE" DefaultData="data(Sharks)" StartColumn="2" PreCommand="@_Build_AdWorld_">
+<!-- more things... -->
+</Function>
+</Menue>
+```
+
+New XML file:
+```XML
+<RWAPP Date="2015-03-25">
+<Menu Name="Factors">
+<Menu Name="Factors affecting species richness">
+<Function Name="Factors1" HasData="TRUE" Data="data(Sharks)" PreCommand="@_Build_AdWorld_">
+<!-- more things... -->
+</Function>
+<Function Name="Factors2" HasData="TRUE" PreCommand="@_Build_AdWorld_">
+<Data Name="data(Sharks)" StartColumn="2" />
+<!-- more things... -->
+</Function>
+</Menu>
+</RWApp>
+```
+
 The following text replacements can be done automatically using any text editor. Note that sometimes blanks are included, and they are important. Do not type the single quotes.
 
 - 'MenuEntry' -> 'Menu'
@@ -170,8 +201,7 @@ A totally converted new XML for FactorsR is shown below:
 <RWApp Date="2015-03-24">
 <Menu Name="Factors">
 <Menu Name="Factors affecting species richness">
-<Function Name="Factors" HasData="TRUE" DataHeader="TRUE" PreCommand="@_Build_AdWorld_">
-  <Data Name="data(Sharks)"/>
+<Function Name="Factors" HasData="TRUE" DataHeader="TRUE" PreCommand="@_Build_AdWorld_" Data="data(Sharks)">
   <ExecuteCommandOnce>require(MapsR)\ndata(adworld)</ExecuteCommandOnce>
   <Argument Name="Area">
     <Viewer Type="Map"/>
