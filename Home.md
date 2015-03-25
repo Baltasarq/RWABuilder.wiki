@@ -2,12 +2,12 @@ Wiki
 ====
 Documents
 ---------
-[[Xml-Format-v1]]
+[[XMl v1|Xml-Format-v1]]
 
-[[Xml-Format-v2]]
+[[XML v2|Xml-Format-v2]]
 
-[[Updating-data-files]]
+[[Updating data files from XML v1 to XML v2|Updating-data-files]]
 
 Reports
 -------
-[[Report-20141230]]
+[[30/12/2014 Report about needs of updating the XML format|Report-20141230]]
