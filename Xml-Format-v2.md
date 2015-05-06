@@ -227,9 +227,7 @@ The purpose of the argument tag is to be able to specify arguments for functions
     ReadOnly="TRUE/FALSE"
     AllowMultiSelect="TRUE/FALSE" >
     
-    <Description>
-        <Text Language="ES">Help info</Text> <!--language ISO 936 code-->
-    </Description>
+    <Description>Help info</Description>
 
     <Viewer
             Type="Plain/DataColumns/DataValues/Map/TaxTree/
