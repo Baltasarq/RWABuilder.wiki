@@ -13,6 +13,8 @@ Documents
 
 [[Updating data files from XML v1 to XML v2|Updating-data-files]]
 
+[[Format for RWA packages|rwa-format]]
+
 Reports
 -------
 [[30/12/2014 Report about needs of updating the XML format|Report-20141230]]
