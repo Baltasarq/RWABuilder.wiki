@@ -15,6 +15,8 @@ Documents
 
 [[Format for RWA packages|rwa-format]]
 
+[[The XML parser|The-XML-Parser]]
+
 Reports
 -------
 [[30/12/2014 Report about needs of updating the XML format|Report-20141230]]
