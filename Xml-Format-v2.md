@@ -232,16 +232,15 @@ The purpose of the argument tag is to be able to specify arguments for functions
     <Description>Help info</Description>
 
     <Viewer
-            Type="Plain/DataColumns/DataValues/Map/TaxTree/
-                  SimpleValueSet/MultiValueSet/SimpleColorPicker/MultiColorPicker">
-            [<Data>CSV values</Data> <!--when type is Simple/MultiValueSet -->]
+            Type="Plain/DataColumns/DataValues/Map/TaxTree/ValueSet/ColorPicker">
+            [<Data>CSV values</Data> <!--when type is ValueSet -->]
     </Viewer>
 </Argument>
 ```
 
 **Occurrence frequency**
 
-The most used fields are: *Name*, *Value*, *ReadOnly* y *Multiselect*.
+The most used fields are: *Name*, *Value*, *ReadOnly* and *AllowMultiselect*.
 After that, *DependsFrom* is somewhat frequent.
 
 ### Graphic menus
