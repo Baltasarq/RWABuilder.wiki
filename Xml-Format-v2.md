@@ -147,10 +147,9 @@ Functions are central for RWizard Applications. This allows to call existing fun
 ```HTML
 <Function Package="package_name" Name="function_name"
         [Caption="caption_in_menu_for_function"]
-        [HasData="true/false"]
+        [HasData="true/false"] [Data="value"]
         [DataHeader="true/false"]
         [RemoveQuotationMarks="true/false"]
-        [DefaultData="value"]
         [StartColumn="1"]
         [EndColumn="1"]
         [PreCommand="value"]>
