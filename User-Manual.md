@@ -29,7 +29,7 @@ In the image above you can see the basic elements of the application window:
         - Show log: shows the events log of the application.
         - About: shows info about RWABuilder.
 - Tool bar: The most common actions are available here. In the image: New, Load, Save, Save as, Preview, App Properties, and Quit.
-- Menu structure: In this panel (the left part of the main window) the structure of the menu for the application is shown.
+- [[Menu structure|Menu-structure]]: In this panel (the left part of the main window) the structure of the menu for the application is shown.
     - Menu components manager: sitting at the right side of the menu structure panel, menu components can be moved up, down, or even removed.
 - Property sheet for the selected menu component: this the right panel of the application. It contains an editor which allows the user to modify the menu component selected on the menu structure.
     - Arguments manager: It allows to add new argument to a function, edit the function call arguments for this function (in a separate dialog), and remove function arguments.
