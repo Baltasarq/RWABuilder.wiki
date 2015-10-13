@@ -12,6 +12,6 @@ The field *name* is available for any component that has an active property shee
 Available editors:
   - **Separators**: do not sport any property sheet.
   - **Menus**: Only the name can be modified in [[these editors|Property-sheet-menu]].
-  - **Functions**: The most complex [[editor|Property-sheet-function]].
+  - **Functions**: The most complex [[editor|Property-sheet-function]]. [[Those functions inside image menus still have a couple more properties in their editors|Property-sheet-imageEntry]].
   - **PDF references**: [[Editor|Property-sheet-pdf]] capable of modifying the file name of the PDF being referenced.
   - **Image menus**: This [[Editor|Property-sheet-imageMenu]] allows to modify the name of the menu, as well as various characteristics of the images to use.
