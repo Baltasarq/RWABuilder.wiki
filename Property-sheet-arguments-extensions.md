@@ -12,6 +12,6 @@ While the most typical argument is marked as *plain*, there are other possibilit
 
 When users select ValueSet, they have the column at the right, with the picture of a pencil, to set the available values. These values are provided in CSV format, and when the *Value* field is entered, a dialog will allow to choose among them.
 
-If *ColorPicker** is selected, then a specialized dialog will be open when entered in the *Value* field, allowing to set one or more colors.
+If **ColorPicker** is selected, then a specialized dialog will be open when entered in the *Value* field, allowing to set one or more colors.
 
 
