@@ -147,6 +147,7 @@ Functions are central for RWizard Applications. This allows to call existing fun
 ```HTML
 <Function Package="package_name" Name="function_name"
         [Caption="caption_in_menu_for_function"]
+        [Default="true/false"]
         [HasData="true/false"] [Data="value"]
         [DataHeader="true/false"]
         [RemoveQuotationMarks="true/false"]
@@ -163,6 +164,7 @@ Functions are central for RWizard Applications. This allows to call existing fun
 
 - **Argument** are the possible arguments for the function.
 - **Caption** is the text that will be visible in the menu entry. If present, it is used instead of the function name. If not present or empty, the function name will be used instead.
+- **Default** indicates whether this function has its default values.
 
 **Example**
 ```HTML
