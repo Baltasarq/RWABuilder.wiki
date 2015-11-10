@@ -30,6 +30,7 @@ App: Applications/app1.xml
 UUID: 484fd06b-2a5b-4cd4-97a4-09958e078b2d
 Time: 2015-05-29T11:17:06+02:00
 Pdf: Pdf/manual.pdf
+Src: Src/app1.zip
 ```
 
 The manifest is composed by lines which are separated by a tag, a colon (':'), and a value. The **name** tag holds the general name of the application. The **UUID** tag shows the universal unique identifier for this package. The **Time** tag indicates the date and time (ISO-8601) in which the package was created. The **App** tag holds the location of the application file (all paths are local). Several optional **Pdf** tags hold the PDF files inside the **Pdf** directory, as well as any number of optional **Grf** tags indicates the image files needed in the package.
