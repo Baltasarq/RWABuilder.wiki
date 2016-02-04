@@ -17,6 +17,8 @@ Documents
 
 [[The XML parser|The-XML-Parser]]
 
+[[The Package Class|The-Package-Class]]
+
 Reports
 -------
 [[30/12/2014 Report about needs of updating the XML format|Report-20141230]]
