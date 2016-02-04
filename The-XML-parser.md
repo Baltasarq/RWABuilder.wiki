@@ -48,4 +48,4 @@ menu.SaveToFile( "example.xml" );
 Exceptions
 ==========
 
-Both loading and saving, it is possible that exceptions derived form **System.IO.IOException** are thrown if the file cannot be created, and from **System.Xml.XmlException** in case the document is malformed. The code automatically creates a log, but in order to use it you must call AppInfo.BuildLog(), AND defined the symbol TRACE in the compiler options. This has nothing to do with debug information generation.
+Both loading and saving, it is possible that exceptions derived form **System.IO.IOException** are thrown if the file cannot be created, and from **System.Xml.XmlException** in case the document is malformed. The code automatically creates a log, but in order to use it you must call _AppInfo.BuildLog()_, AND have the symbol TRACE defined in the compiler options. Note that this has nothing to do with debug information generation.
