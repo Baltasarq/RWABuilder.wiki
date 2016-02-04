@@ -1,11 +1,11 @@
 RWA package format
 ==================
 
-**RWABuilder** is able to generate a package for any application, which includes at least the application itself, its PDF and graphic files, and the compressed source code and manuals (*.zip and *.tar.gz files).
+**RWABuilder** generates a package for RWizard applications, which includes at least the application itself, its PDF and graphic files, the compressed source code and windows binaries (*.zip and *.tar.gz files).
 
-The *rwa* package is a Zip file, which at least includes a manifest file in its root folder, and the *Applications* folder in which the xml for the application's menu is stored. Optionally, you can also find the *Src* folder holds the packaged file of the source code, while *Doc* stores the packaged documentation; the *Graph* folder in which the associated image files are stored, and the *Pdf* folder in which all manual files are stored.
+The *rwa* package is a Zip file, which at least includes a manifest file in its root folder, and the *Applications* folder in which the xml for the application's menu is stored. Optionally, you can also find the *Src* folder which holds the packaged file of the source code in tgz format, the *WinBin* which stores Windows binaries in Zip format; the *Graph* folder in which the associated image files are stored, and the *Pdf* folder in which all manual files are stored.
 
-Say that you package the *app1* application, in which the *manual.pdf* file is referenced, and the source code file is *app1.zip*. In that case, **RWABuilder** will create the *app1.rwa* file:
+Say that you create the *app1* application, in which the *manual.pdf* file is referenced, and the source code file is *app1.zip*. In that case, **RWABuilder** will create a *app1.rwa* file with the following internal Zip structure:
 
 ```
     manifest
@@ -19,7 +19,7 @@ Say that you package the *app1* application, in which the *manual.pdf* file is r
 
 Manifest format
 ---------------
-The manifest format supports comment lines, which starts with char '#'. Comment lines and empty lines can be safely ignored. An example, following the case above, follows.
+The manifest format supports comment lines, which starts with char '#'. Comment lines and empty lines can be safely ignored. An example, following the case above, is below.
 
 ```
 # RWABuilder
