@@ -218,7 +218,7 @@ The purpose of the argument tag is to be able to specify arguments for functions
 * AllowMultiselect: TRUE/FALSE depending on whether multiple values at a time can be selected.
 * DependsFrom: Connects this argument to an existing variable, making it possible to select from the categories of the second. If viewer is *TaxTree* (see below), then it is saved with the **SecondValueField** tag.
 * Description: Help info about the argument.
-* Viewer: Plain, DataColumns, DataValues, Map, TaxTree, ValueSet, ColorPicker. The *viewer* tag can determine a set values for the viewer (when *type* is *ValueSet*). Take into account that, for backwards compatibility reasons, the viewer info can be loaded from an attribute of Function, when is simple (i.e., there is no data information).
+* Viewer: Plain, DataColumns, DataValues, Map, TaxTree, ValueSet, ColorPicker, FontPicker. The *viewer* tag can determine a set values for the viewer (when *type* is *ValueSet*). Take into account that, for backwards compatibility reasons, the viewer info can be loaded from an attribute of Function, when is simple (i.e., there is no data information).
 * Data: This can also appear as an attribute for Function when it is simple (i.e., no start and end columns information is needed). The main information is the value for the data field, but it can also include the start column and end column information.
 
 ```XML
