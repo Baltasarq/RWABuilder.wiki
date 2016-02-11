@@ -22,9 +22,12 @@ The root of the XML document is **RWapp**. This tag does not have a correspondin
 </RWapp>
 ```
 
-The following attributes are available, though optional (they default to john@doe.com and the current date):
-- *AuthorEmail*: The e.mail of the author.
-- *Date*: The creation date of the app, following as in ISO 8601.
+The following attributes are available, though optional:
+- *AuthorEmail*: The e.mail of the author (defaults to empty).
+- *Date*: The creation date of the app, following as in ISO 8601 (defaults to the current date).
+- *RequiredPackages*: Path to a file in text format, which is a list of required packages.
+- *WindowsBinaries*: Path to a Zip file, which are the windows binaries for the package.
+- *SourceCode*: Path to a tgz file, the source code for the package, compressed.
 
 ### The Menu tag
 
