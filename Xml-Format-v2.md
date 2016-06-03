@@ -217,6 +217,7 @@ The purpose of the argument tag is to be able to specify arguments for functions
 * Name: The name of the argument
 * Value: Its value, when it is known.
 * Required: TRUE/FALSE depending on whether it is required.
+* IsDataArgument: TRUE/FALSE depending on whether this argument is a "DATA" argument.
 * ReadOnly: TRUE/FALSE depending on whether it is editable.
 * AllowMultiselect: TRUE/FALSE depending on whether multiple values at a time can be selected.
 * DependsFrom: Connects this argument to an existing variable, making it possible to select from the categories of the second. If viewer is *TaxTree* (see below), then it is saved with the **SecondValueField** tag.
@@ -230,6 +231,7 @@ The purpose of the argument tag is to be able to specify arguments for functions
     Value="<value>"
     DependsFrom="<depends>"
     Required="TRUE/FALSE"
+    IsDataArgument="TRUE/FALSE"
     ReadOnly="TRUE/FALSE"
     AllowMultiSelect="TRUE/FALSE" >
     
